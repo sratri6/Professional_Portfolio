@@ -129,6 +129,4 @@ I enjoy combining engineering fundamentals, architectural thinking and emerging 
 
 ---
 
-💡 *"Great data architecture is not just about moving data; it's about building the foundation for better decisions, innovation and business transformation."*
-
-🚀 *Building the future of data engineering, one intelligent solution at a time.*
+💡 *"Great data architecture is not just about moving data; it's about building the foundation for faster and better decisions, innovation and business transformation."*

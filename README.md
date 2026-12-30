@@ -32,6 +32,6 @@ A resume summarises experience; this repository provides the evidence behind it.
 
 #### Academic Trainings
 
-- [Airports Authority of India](Academic%20Trainings/Airports_Authority_of_India.jpg)
-- BSNL: [Silver](Academic%20Trainings/BSNL_Silver.jpg) · [Gold](Academic%20Trainings/BSNL_Gold.jpg) · [Platinum](Academic%20Trainings/BSNL_Platinum.jpg)
-- [Doordarshan](Academic%20Trainings/Doordarshan.jpg)
+- [Airports Authority of India](Academic_Trainings/Airports_Authority_of_India.jpg)
+- BSNL: [Silver](Academic_Trainings/BSNL_Silver.jpg) · [Gold](Academic_Trainings/BSNL_Gold.jpg) · [Platinum](Academic_Trainings/BSNL_Platinum.jpg)
+- [Doordarshan](Academic_Trainings/Doordarshan.jpg)

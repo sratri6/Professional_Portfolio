@@ -8,10 +8,6 @@ This repository is a single, organised record of my professional journey in data
 - **Awards:** Recognition received at WNS, Allstate and CGI for my work and contributions.
 - **Academic Trainings:** Industrial training completed with organisations including BSNL, Doordarshan and the Airports Authority of India, where my technical foundation began.
 
-**Why I maintain it**
-
-A resume summarises experience; this repository provides the evidence behind it. I update it as I earn new certifications, take on new challenges and grow in areas such as modern data platforms and AI-driven engineering.
-
 ### 📁 Portfolio Documents
 
 #### Certifications and Course Certificates

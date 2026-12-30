@@ -22,7 +22,7 @@ This repository is a single, organised record of my professional journey in data
 
 | Organisation | Awards |
 | --- | --- |
-| WNS | [Game Changer](Awards/WNS_Game-changer.jpeg) · [Go Getter](Awards/WNS_Go-getter.jpeg) · [Excel at Work (1)](Awards/WNS_Excel@Work.jpg) · [Excel at Work (2)](Awards/WNS_Excel_at_work.jpeg) |
+| WNS | [Game Changer](Awards/WNS_Game-changer.jpeg) · [Go Getter](Awards/WNS_Go-getter.jpeg) · [Excel@Work](Awards/WNS_Excel@Work.jpg) · [Excel at Work](Awards/WNS_Excel_at_work.jpeg) |
 | Allstate | [Cultural](Awards/Allstate_Cultural.jpg) · [Spotted](Awards/Allstate_Spotted.jpg) |
 | CGI | [APEX Argo](Awards/CGI_APEX_Argo.jpeg) · [Pat on the Back](Awards/CGI_Pat_on_the_back.jpeg) |
 
